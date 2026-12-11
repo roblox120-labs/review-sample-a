@@ -5,8 +5,6 @@ neverApprove:
   - ".github/workflows/**"
 alwaysApprove:
   - "docs/**"
-onlyApprove:
-  - "docs/**"
-  - "src/**"
+onlyApprove: []
 ---
 Require human review for anything except routine docs edits.
