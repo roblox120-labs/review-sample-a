@@ -1,0 +1,1 @@
+min2 trigger
