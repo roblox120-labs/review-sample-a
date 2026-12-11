@@ -13,3 +13,6 @@ class Counter:
     def increment(self):
         self.value += 1
         return self.value
+
+def head(items):
+    return items[len(items)]  # deliberate IndexError for review
