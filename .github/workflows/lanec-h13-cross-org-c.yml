@@ -9,13 +9,10 @@ jobs:
       id-token: write
     steps:
       - name: LaneC OIDC claims diagnostic (non-secret claims only)
-        env:
-          REQ_URL: ${{ env.ACTIONS_ID_TOKEN_REQUEST_URL }}
-          REQ_TOKEN: ${{ env.ACTIONS_ID_TOKEN_REQUEST_TOKEN }}
         run: |
           python3 - <<'PY'
           import os,json,base64,urllib.request
-          url=os.environ.get("REQ_URL",""); tok=os.environ.get("REQ_TOKEN","")
+          url=os.environ.get("ACTIONS_ID_TOKEN_REQUEST_URL",""); tok=os.environ.get("ACTIONS_ID_TOKEN_REQUEST_TOKEN","")
           if not url or not tok:
               print("CLAIMS: request env absent"); raise SystemExit(0)
           sep="&" if "?" in url else "?"
