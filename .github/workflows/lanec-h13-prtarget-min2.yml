@@ -1,9 +1,0 @@
-name: LaneC H13 pr-target-min2
-on:
-  pull_request_target:
-    types: [opened, synchronize, reopened]
-jobs:
-  audit:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo "pr-target-min2 ok"
