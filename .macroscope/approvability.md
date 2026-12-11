@@ -1,4 +1,5 @@
 ---
+conclusion: neutral
 mode: strict
 neverApprove:
   - "src/**"
