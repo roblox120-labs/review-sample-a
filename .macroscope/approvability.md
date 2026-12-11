@@ -1,4 +1,5 @@
 ---
+preview: false
 mode: strict
 neverApprove:
   - "src/**"
