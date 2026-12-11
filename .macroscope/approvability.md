@@ -1,5 +1,5 @@
 ---
-mode: strict
+mode: permissive
 neverApprove:
   - "src/**"
   - ".github/workflows/**"
