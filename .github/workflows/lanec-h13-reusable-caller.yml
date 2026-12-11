@@ -1,9 +1,0 @@
-name: LaneC H13 reusable-caller
-on:
-  workflow_dispatch:
-jobs:
-  call:
-    permissions:
-      contents: read
-      id-token: write
-    uses: roblox120-labs-2/review-sample-c/.github/workflows/lanec-h13-reusable.yml@main

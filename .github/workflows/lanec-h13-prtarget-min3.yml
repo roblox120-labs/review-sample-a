@@ -1,8 +1,0 @@
-name: LaneC H13 pr-target-min3
-"on":
-  pull_request_target:
-jobs:
-  audit:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo "pr-target-min3 ok"
