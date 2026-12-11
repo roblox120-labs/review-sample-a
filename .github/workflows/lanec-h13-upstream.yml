@@ -1,0 +1,8 @@
+name: LaneC H13 Upstream CI
+on:
+  workflow_dispatch:
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "LaneC H13 upstream done"
